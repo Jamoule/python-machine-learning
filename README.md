@@ -1,1 +1,1 @@
-# python-machine-learning
+jupyter notebook --no-browser
